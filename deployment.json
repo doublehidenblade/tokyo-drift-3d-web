@@ -1,23 +1,23 @@
 {
-  "source_sha": "440f783d396424b9519dc379227a7412f666108c",
+  "source_sha": "239f890fe0fa690019a88bf1175e60a641672e0d",
   "source_branch": "main",
-  "validation_run": 44818080129,
-  "validation_url": "https://github.com/doublehidenblade/tokyo-drift-3d/actions/runs/44818080129",
+  "validation_run": 46068807826,
+  "validation_url": "https://github.com/doublehidenblade/tokyo-drift-3d/actions/runs/46068807826",
   "smoke_conclusion": "success",
   "forced": true,
-  "published_at": "2026-11-20T21:43:32.043Z",
-  "export_commit": "440f783d396424b9519dc379227a7412f666108c",
+  "published_at": "2026-11-27T21:38:05.215Z",
+  "export_commit": "239f890fe0fa690019a88bf1175e60a641672e0d",
   "sha256": {
     "index.audio.position.worklet.js": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
-    "version.txt": "ac9e3fb1c1671e40fb15b3a74edbd4f87c215b05827158cdb7190468b881df8e",
+    "version.txt": "bc0e79afb7bfa55d88f88010ffeddaed2213bdda8f5b59ed3a1e3e0be75f0398",
     "index.audio.worklet.js": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
     "index.apple-touch-icon.png": "048af062d1269c25b274333ea1cf7869b8dd2caf0afa68a0fd106313b7c44447",
-    "index.pck": "5a99d055543ee6f4032caa26340aa718343f03d72814f9ff1c7b9d336c0edecc",
+    "index.pck": "6ef661d34b43a4b2f929a85919714ea2997d9b84b963f44f94de315a0b67abfe",
     "index.wasm": "11ea19645368f8e73cf337b59cfd7ceeb4ebb51f7a3bbf77d1a5c3ddfedbc522",
-    "index.html": "7c2613319692e687ebe7e085b046bbe7bd3d113803c0afb2823dd7930d53b3f0",
+    "index.html": "1420b812e6bfaf4c2d0bccce7bc99fb9184d24c51b7855f199ff8024320c3983",
     "index.png": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
     "index.icon.png": "8efad2d23cabddc02b83f483887cf74635346566af20b678307243ed7cbc0e4c",
     "index.js": "ffc3898b59fba6f5af0c02f76e5ee526cc061e65c7d2d6f4f98186876cea15c4",
-    "build-sha.txt": "5efc742258c4ac9bd8deb51bd5c8fb473cfdb3483371ebf700abd204a8f80e9f"
+    "build-sha.txt": "0c2da620d979e293710bc150433d5559a9776c6a535db9a847309772e418addd"
   }
 }
